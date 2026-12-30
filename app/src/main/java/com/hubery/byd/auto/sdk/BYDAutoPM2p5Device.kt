@@ -60,7 +60,7 @@ class BYDAutoPM2p5Device(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoPM2p5Device"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.pm2p5.BYDAutoPM2p5Device"
+        private const val CLASS_NAME = "android.hardware.bydauto.pm2p5.BYDAutoPM2p5Device"
 
         const val STATE_OPEN = 1
         const val STATE_CLOSE = 2

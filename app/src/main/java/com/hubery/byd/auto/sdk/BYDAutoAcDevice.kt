@@ -345,7 +345,7 @@ class BYDAutoAcDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoAcDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.ac.BYDAutoAcDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.ac.BYDAutoAcDevice"
 
         // ==================== 空调状态常量 ====================
 

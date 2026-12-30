@@ -207,7 +207,7 @@ class BYDAutoBodyworkDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoBodyworkDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.bodywork.BYDAutoBodyworkDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.bodywork.BYDAutoBodyworkDevice"
 
         // ==================== 车门区域常量 ====================
 

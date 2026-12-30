@@ -311,7 +311,7 @@ class BYDAutoSettingDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoSettingDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.setting.BYDAutoSettingDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.setting.BYDAutoSettingDevice"
         private const val INVALID_VALUE = -2147482645
 
         private val FRONT_LEFT_LEVEL_GETTERS = arrayOf(

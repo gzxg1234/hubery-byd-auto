@@ -52,7 +52,7 @@ class BYDAutoEngineDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoEngineDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.engine.BYDAutoEngineDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.engine.BYDAutoEngineDevice"
 
         const val ENGINE_VOICE_SIMULATOR_OFF = 0
         const val ENGINE_VOICE_SIMULATOR_ON = 1

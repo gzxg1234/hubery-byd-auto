@@ -74,7 +74,7 @@ class BYDAutoDoorLockDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoDoorLockDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.doorlock.BYDAutoDoorLockDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.doorlock.BYDAutoDoorLockDevice"
 
         // ==================== 车门区域常量 ====================
 

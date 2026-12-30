@@ -31,6 +31,6 @@ class BYDAutoLightDevice(context: Context) {
 
     companion object {
         private const val TAG = "BYDAutoLightDevice"
-        private const val CLASS_NAME = "bydservice.android.hardware.bydauto.light.BYDAutoLightDevice"
+        private const val CLASS_NAME = "android.hardware.bydauto.light.BYDAutoLightDevice"
     }
 }
