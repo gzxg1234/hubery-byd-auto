@@ -56,7 +56,7 @@ data class VoiceAssistantConfig(
         const val DEFAULT_VOICE_ID = "zh_female_vv_jupiter_bigtts"
         const val DEFAULT_GREETING_TEXT = "你好，我在呢"
         const val DEFAULT_IDLE_TIMEOUT_SECONDS = 60
-        const val MIN_IDLE_TIMEOUT_SECONDS = 20
+        const val MIN_IDLE_TIMEOUT_SECONDS = 5
         const val MAX_IDLE_TIMEOUT_SECONDS = 300
 
         val VOICE_PRESETS = listOf(

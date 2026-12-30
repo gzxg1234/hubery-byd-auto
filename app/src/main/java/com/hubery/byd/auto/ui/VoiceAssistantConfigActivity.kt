@@ -60,7 +60,7 @@ class VoiceAssistantConfigActivity : BaseActivity() {
 
     private var keyVisible = false
     private var ignorePresetCallback = false
-    private val idleTimeoutOptions = listOf(30, 60, 120, 180)
+    private val idleTimeoutOptions = listOf(5, 10, 30, 60, 120, 180)
 
     private val voiceStateListener = DoubaoVoiceEngineManager.StateListener { snapshot ->
         renderSessionDiag(snapshot)
@@ -185,7 +185,7 @@ class VoiceAssistantConfigActivity : BaseActivity() {
         switchGreeting.isChecked = config.enableGreeting
         etGreeting.setText(config.greetingText)
         val timeoutIndex = idleTimeoutOptions.indexOf(config.idleTimeoutSeconds).let {
-            if (it >= 0) it else 1
+            if (it >= 0) it else idleTimeoutOptions.indexOf(VoiceAssistantConfig.DEFAULT_IDLE_TIMEOUT_SECONDS)
         }
         spIdleTimeout.setSelection(timeoutIndex)
         etInstructions.setText(config.customInstructions)
