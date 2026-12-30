@@ -4,7 +4,6 @@ build/
 !gradle/wrapper/gradle-wrapper.jar
 
 # Local configuration
-local.properties
 
 # Android Studio
 .idea/
@@ -36,6 +35,7 @@ click_log*.txt
 # Local-only sensitive material
 source/
 *.jks
+!/release-signing.jks
 *.p12
 *.pem
 *.key
